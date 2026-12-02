@@ -24,22 +24,15 @@ public class Kafe07 {
         System.out.println("Silahkan pilih menu yang Anda inginkan");
     }
 
+    public static void ubahNama(String nama) {
+    nama = "Tamu";
+    System.out.println("Di dalam fungsi: " + nama);
+    }
+
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
+        String nama = "Andi";
+        ubahNama(nama);
+        System.out.println("Di main: " + nama);
 
-        System.out.print("Masukkan nama pelanggan: ");
-        String nama = sc.nextLine();
-
-        System.out.print("Apakah Anda member? (y/n): ");
-        char status = sc.next().charAt(0);
-
-        System.out.print("Masukkan jam kunjung (0-23): ");
-        int jam = sc.nextInt();
-
-        boolean member = (status == 'y' || status == 'Y');
-
-        Menu(nama, member, jam);
-
-        sc.close();
     }
 }
