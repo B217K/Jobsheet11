@@ -12,16 +12,16 @@ public class HitungBalok07 {
         System.out.print("Masukkan tinggi: ");
         t = sc.nextInt();
 
-        L = hitungLuas(p,l);
+        L = hitungLuas(l,p);
         System.out.println("Luas persegi panjang: "+ L);
         
-        vol = hitungVolume(t,p,l);
+        vol = hitungVolume(p,l,t);
         System.out.println("Volume balok: "+ vol);
 
         sc.close();
     }
     public static int hitungLuas(int pj, int lb) {
-        int Luas = pj*lb;
+        int Luas = pj+lb;
         return Luas;
     }
     public static int hitungVolume(int tg, int a, int b) {
