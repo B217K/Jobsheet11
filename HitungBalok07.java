@@ -12,21 +12,11 @@ public class HitungBalok07 {
         System.out.print("Masukkan tinggi: ");
         t = sc.nextInt();
 
-        L = hitungLuas(p,l);
-        System.out.println("Luas persegi panjang: "+ L);
+        L = p*l;
+        System.out.println("Luas persegi panjang adalah: "+ L);
+        vol = L*t:
+        System.out.println("Volume baloknya: "+ vol);
         
-        vol = hitungVolume(p,l,t);
-        System.out.println("Volume balok: "+ vol);
-
         sc.close();
-    }
-    public static int hitungLuas(int pj, int lb) {
-        int Luas = pj*lb;
-        return Luas;
-    }
-    public static int hitungVolume(int a, int b, int tg) {
-        int Volume = hitungLuas(a,b)*tg;
-        return Volume;
-
     }
 }
